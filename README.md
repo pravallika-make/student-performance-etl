@@ -37,3 +37,34 @@ To test the code using pytest, run the following command in **PowerShell**:
 PS C:\> pytest -q tests.py
 ```
 **Note:** "-q" is used to condense the output of the above command.
+
+
+
+
+# Student Performance ETL Pipeline
+
+## Overview
+This project demonstrates an ETL (Extract, Transform, Load) pipeline for student performance data. The pipeline extracts raw data from CSV files, performs data cleaning and transformations using Pandas, and loads the processed data into a PostgreSQL database for analytical querying.
+
+## Tech Stack
+- Python
+- Pandas
+- PostgreSQL
+- SQLAlchemy
+
+## ETL Process
+1. **Extract**: Load student performance data from CSV files
+2. **Transform**: Handle missing values, standardize column names, and validate data types
+3. **Load**: Store the cleaned data into PostgreSQL tables
+
+## Modifications & Learnings
+- Adapted an open-source ETL structure for student performance use cases
+- Customized data cleaning logic using Pandas
+- Modified database schema for analytics
+- Ran SQL queries for performance analysis
+
+## How to Run
+```bash
+pip install -r requirements.txt
+python etl_pipeline.py
+
